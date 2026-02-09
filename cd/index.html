@@ -9312,7 +9312,12 @@
     preload="none" loop></audio>
 
 
-
+<script>
+window.addEventListener("load", () => {
+    const audio = document.getElementById("audio");
+    audio.muted = false;   // bật tiếng sau khi load
+});
+</script>
 
 
 
