@@ -9311,13 +9311,13 @@
     src="./images/mpeg.mp3"
     preload="none" loop></audio>
 
-
 <script>
-window.addEventListener("load", () => {
-    const audio = document.getElementById("audio");
-    audio.muted = false;   // bật tiếng sau khi load
-});
+window.addEventListener("click", () => {
+    const audio = document.getElementById("123");
+    audio.play();
+}, { once: true });
 </script>
+
 
 
 
